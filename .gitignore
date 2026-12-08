@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+
+# Environment variables (never commit real .env)
+.env
+*.env.local
+backend/.env
+frontend/.env
+
+# Build outputs
+frontend/dist/
+dist/
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
